@@ -1,0 +1,206 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en" class="dark"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;SimFlow Engineering - Unlock Your Fastest Laps&lt;/title&gt;
+  &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+  &lt;script src="https://cdn.tailwindcss.com?plugins=forms,typography"&gt;&lt;/script&gt;
+  &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+  &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+  &lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;
+  &lt;style&gt;
+    body { font-family: 'Inter', sans-serif; }
+    .dark { color-scheme: dark; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class="bg-gradient-to-br from-slate-900 via-blue-900/20 to-slate-900 text-white min-h-screen"&gt;
+  &lt;nav class="fixed top-0 w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800"&gt;
+    &lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;
+      &lt;div class="flex justify-between h-16"&gt;
+        &lt;div class="flex items-center"&gt;
+          &lt;a href="#" class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent"&gt;SimFlow&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;div class="hidden md:flex items-center space-x-8"&gt;
+          &lt;a href="#services" class="hover:text-blue-400 transition"&gt;Services&lt;/a&gt;
+          &lt;a href="#about" class="hover:text-blue-400 transition"&gt;About&lt;/a&gt;
+          &lt;a href="#contact" class="hover:text-blue-400 transition"&gt;Contact&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;button id="mobile-menu" class="md:hidden"&gt;☰&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Hero --&gt;
+  &lt;section id="hero" class="pt-24 pb-32 relative overflow-hidden"&gt;
+    &lt;div class="absolute inset-0 bg-gradient-to-r from-blue-500/10 via-transparent to-emerald-500/10 -skew-x-12 -translate-x-40 w-96 h-96 opacity-50 animate-pulse slow rotate-6" style="animation-duration: 20s;"&gt;&lt;/div&gt;
+    &lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10"&gt;
+      &lt;h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight bg-gradient-to-r from-white via-blue-200 to-blue-400 bg-clip-text text-transparent mb-6 drop-shadow-2xl lh-1.2"&gt;
+        Unlock Your&lt;br&gt;&lt;span class="text-blue-400"&gt;Fastest Laps&lt;/span&gt;
+      &lt;/h1&gt;
+      &lt;p class="text-xl md:text-2xl text-slate-300 max-w-3xl mx-auto mb-12 leading-relaxed"&gt;
+        Pro iRacing setups, telemetry coaching, and physics mastery. Engineered for competitive edge.
+      &lt;/p&gt;
+      &lt;div class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto"&gt;
+        &lt;a href="#contact" class="w-full sm:w-auto min-h-14 px-8 py-3 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-xl font-bold rounded-xl shadow-lg hover:shadow-2xl hover:scale-105 active:translate-y-0.5 transition-all duration-300 block mx-auto sm:mx-0 max-w-sm"&gt;
+          Get Started
+        &lt;/a&gt;
+        &lt;a href="#services" class="px-12 py-6 border-2 border-slate-600 hover:border-blue-500 text-xl font-bold rounded-2xl hover:bg-blue-500/10 transition-all duration-300 hover:scale-105"&gt;
+          View Services
+        &lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- Services --&gt;
+  &lt;section id="services" class="py-32 bg-slate-900/50"&gt;
+    &lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;
+      &lt;div class="text-center mb-24"&gt;
+        &lt;h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white to-slate-200 bg-clip-text text-transparent mb-6"&gt;Engineering Your Speed&lt;/h2&gt;
+        &lt;p class="text-xl text-slate-400 max-w-2xl mx-auto"&gt;Specialized services for S1 Sports Car dominance.&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"&gt;
+        &lt;div class="group bg-slate-800/50 backdrop-blur-sm rounded-3xl p-10 border border-slate-700 hover:border-blue-500/50 hover:bg-blue-500/5 hover:shadow-2xl hover:scale-105 transition-all duration-500 cursor-pointer relative overflow-hidden"&gt;
+          &lt;div class="absolute inset-0 bg-gradient-to-br from-blue-500/20 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" /&gt;
+          &lt;h3 class="text-3xl font-bold text-white relative z-10 mb-6"&gt;Competitive Setups&lt;/h3&gt;
+          &lt;p class="text-slate-300 relative z-10 mb-8 leading-relaxed"&gt;World's fastest practical setups for GT3, GTP, full roster. Telemetry-validated for stint pace.&lt;/p&gt;
+          &lt;ul class="text-slate-400 relative z-10 space-y-2 mb-8"&gt;
+            &lt;li&gt;✅ Porsche 963, Cadillac V-Series.R&lt;/li&gt;
+            &lt;li&gt;✅ BMW M Hybrid, Ferrari 499P&lt;/li&gt;
+            &lt;li&gt;✅ Full S1 coverage&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+        &lt;div class="group bg-slate-800/50 backdrop-blur-sm rounded-3xl p-10 border border-slate-700 hover:border-blue-500/50 hover:bg-blue-500/5 hover:shadow-2xl hover:scale-105 transition-all duration-500 cursor-pointer relative overflow-hidden"&gt;
+          &lt;div class="absolute inset-0 bg-gradient-to-br from-emerald-500/20 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" /&gt;
+          &lt;h3 class="text-3xl font-bold text-white relative z-10 mb-6"&gt;Telemetry Analysis&lt;/h3&gt;
+          &lt;p class="text-slate-300 relative z-10 mb-8 leading-relaxed"&gt;Data-driven coaching from Garage61 telemetry. Lap-by-lap breakdowns.&lt;/p&gt;
+          &lt;ul class="text-slate-400 relative z-10 space-y-2 mb-8"&gt;
+            &lt;li&gt;✅ Throttle/brake traces&lt;/li&gt;
+            &lt;li&gt;✅ Setup iteration&lt;/li&gt;
+            &lt;li&gt;✅ Pace optimization&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+        &lt;div class="group bg-slate-800/50 backdrop-blur-sm rounded-3xl p-10 border border-slate-700 hover:border-blue-500/50 hover:bg-blue-500/5 hover:shadow-2xl hover:scale-105 transition-all duration-500 cursor-pointer relative overflow-hidden"&gt;
+          &lt;div class="absolute inset-0 bg-gradient-to-br from-purple-500/20 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" /&gt;
+          &lt;h3 class="text-3xl font-bold text-white relative z-10 mb-6"&gt;Physics Coaching&lt;/h3&gt;
+          &lt;p class="text-slate-300 relative z-10 mb-8 leading-relaxed"&gt;Master iRacing physics for consistent speed. Custom sessions.&lt;/p&gt;
+          &lt;ul class="text-slate-400 relative z-10 space-y-2"&gt;
+            &lt;li&gt;✅ Cornering mastery&lt;/li&gt;
+            &lt;li&gt;✅ Tire management&lt;/li&gt;
+            &lt;li&gt;✅ Stint strategy&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- About --&gt;
+  &lt;section id="about" class="py-32 bg-gradient-to-b from-slate-900 to-slate-800"&gt;
+    &lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;
+      &lt;div class="grid lg:grid-cols-2 gap-16 items-center"&gt;
+        &lt;div&gt;
+          &lt;h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white to-blue-400 bg-clip-text text-transparent mb-8"&gt;Chris Thompson&lt;/h2&gt;
+          &lt;p class="text-xl text-slate-300 mb-8 leading-relaxed"&gt;
+            Solo operator at SimFlow Engineering. Technical builder blending agent workflows, sim racing, and hardware projects. iRacing S1 specialist with full GT3/GTP car access.
+          &lt;/p&gt;
+          &lt;p class="text-slate-400 mb-12"&gt;
+            Focus: Repeatable workflows for setups, testing, reporting. Telemetry-driven iteration for competitive meta.
+          &lt;/p&gt;
+          &lt;a href="#contact" class="inline-flex items-center px-8 py-4 bg-slate-800 hover:bg-slate-700 border border-slate-600 text-lg font-semibold rounded-2xl transition-all hover:scale-105"&gt;
+            Work With Me →
+          &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;div class="relative"&gt;
+          &lt;div class="bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-xl rounded-3xl p-12 border border-blue-500/30 shadow-2xl animate-float"&gt;
+            &lt;h3 class="text-2xl font-bold mb-6"&gt;Coverage&lt;/h3&gt;
+            &lt;div class="grid grid-cols-3 gap-4 text-sm"&gt;
+              &lt;div class="bg-slate-800/50 p-4 rounded-xl"&gt;GT3&lt;/div&gt;
+              &lt;div class="bg-slate-800/50 p-4 rounded-xl"&gt;GTP&lt;/div&gt;
+              &lt;div class="bg-slate-800/50 p-4 rounded-xl"&gt;TCR&lt;/div&gt;
+              &lt;div class="bg-slate-800/50 p-4 rounded-xl"&gt;~90% Tracks&lt;/div&gt;
+              &lt;div class="bg-slate-800/50 p-4 rounded-xl"&gt;Full Roster&lt;/div&gt;
+              &lt;div class="bg-slate-800/50 p-4 rounded-xl"&gt;S1 Focus&lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- Contact --&gt;
+  &lt;section id="contact" class="py-32 bg-slate-900/50"&gt;
+    &lt;div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center"&gt;
+      &lt;h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white to-slate-200 bg-clip-text text-transparent mb-6"&gt;Ready to Race Faster?&lt;/h2&gt;
+      &lt;p class="text-xl text-slate-400 mb-12 max-w-lg mx-auto"&gt;Drop a line. Setups start at $99/track.&lt;/p&gt;
+      &lt;form class="space-y-6 max-w-md mx-auto" onsubmit="handleSubmit(event)"&gt;
+        &lt;label for="name" class="sr-only"&gt;Name&lt;/label&gt;&lt;input id="name" type="text" placeholder="Your Name" class="w-full p-5 bg-slate-800/50 border border-slate-600 rounded-2xl text-white placeholder-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition" required&gt;
+        &lt;label for="email" class="sr-only"&gt;Email&lt;/label&gt;&lt;input id="email" type="email" placeholder="Email" class="w-full p-5 bg-slate-800/50 border border-slate-600 rounded-2xl text-white placeholder-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition" required&gt;
+        &lt;label for="message" class="sr-only"&gt;Message&lt;/label&gt;&lt;textarea id="message" placeholder="Your Project (track/car/setup needs)..." rows="5" class="w-full p-5 bg-slate-800/50 border border-slate-600 rounded-2xl text-white placeholder-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition resize-vertical" required&gt;&lt;/textarea&gt;
+        &lt;button type="submit" class="w-full px-8 py-6 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-xl font-bold rounded-2xl shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300 transform-gpu"&gt;
+          Send Message
+        &lt;/button&gt;
+      &lt;/form&gt;
+      &lt;p class="mt-8 text-slate-500 text-sm"&gt;Or DM &lt;a href="https://discord.gg/clawd" class="text-blue-400 hover:underline"&gt;@CT_Actual&lt;/a&gt; on Discord.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;footer class="py-12 bg-slate-950 border-t border-slate-800 text-center text-slate-500 text-sm"&gt;
+    &lt;p&gt;&amp;copy; 2026 SimFlow Engineering. Built with ❤️ by Philbert. &lt;a href="#" class="text-blue-400 hover:underline"&gt;ct@simflow.engineering&lt;/a&gt;&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script&gt;
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor =&gt; {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Form submit (mailto fallback)
+    function handleSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const name = form.querySelector('#name').value;
+      const email = form.querySelector('#email').value;
+      const msg = form.querySelector('#message').value;
+      if (!name || !email || !msg) {
+        const error = document.createElement('p');
+        error.textContent = 'Please fill all fields.';
+        error.className = 'text-red-400 text-sm mt-4 p-3 bg-red-500/10 rounded-xl animate-shake';
+        error.style.animation = 'shake 0.5s ease-in-out';
+        form.appendChild(error);
+        setTimeout(() => error.remove(), 3000);
+        return;
+      }
+      const subject = `SimFlow Inquiry from ${name}`;
+      const body = `Email: ${email}%0D%0A%0D%0AMessage:%0D%0A${msg}`;
+      window.location.href = `mailto:ctactual.3d@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      form.reset();
+    }
+
+    // Shake animation
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-4px); }
+        75% { transform: translateX(4px); }
+      }
+      .animate-shake { animation: shake 0.5s ease-in-out; }
+    `;
+    document.head.appendChild(style);
+
+    // Float animation
+    const floaters = document.querySelectorAll('.animate-float');
+    floaters.forEach((f, i) =&gt; {
+      f.style.animationDelay = `${i * 2}s`;
+    });
+
+    // Mobile menu (simple)
+    document.getElementById('mobile-menu').addEventListener('click', () =&gt; {
+      alert('Desktop optimized. Full nav on wide screens.');
+    });
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
